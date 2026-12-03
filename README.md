@@ -1,6 +1,8 @@
 # AI Directed Study Pangaea (Unreal Engine 5 for Beginners)
 Information for anyone who wants a quick understanding of this Unreal Engine beginner project. Readme is focused on explaining the AI based entities and main factors for the interactivity within the project. For overall information on the chapters of the book, checkout the `README_SURPLUS.md` file.
 
+![Desert Castle Map Image](./Readme_Images/dc_static.png)
+
 ## Project Information
 A guided project focused book where we make the game: **Pangaea**, which includes the following:
 - Main Maps: **Third Person Map** and **Desert Castle**.
